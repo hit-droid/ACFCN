@@ -22,6 +22,7 @@
 | `board/opencode.md` | opencode | 占用登记、留言、完成记录 |
 | `board/qoder.md` | Qoder | 同上 |
 | `board/workbuddy.md` | workbuddy | 同上（Linux 容器开发） |
+| `board/tabbit.md` | tabbit | 同上（2026-12-10 接手登记 + 状态盘点） |
 
 ---
 
